@@ -1,4 +1,4 @@
-# Hi, I’m Md Kiron Shikhe 👋
+# HI, I’M MD KIRON SHEIKH 👋
 
 Beginner web developer from Gazipur, Bangladesh. I’m learning by building small things and putting them on GitHub.
 
@@ -7,7 +7,10 @@ Beginner web developer from Gazipur, Bangladesh. I’m learning by building smal
 - 🌱 Learning HTML, CSS, Git and GitHub
 - 🎯 Next goal: JavaScript basics
 - 💬 Ask me about: getting started with Git and GitHub
-
+## Education
+- 🎓 **B.Sc. in Computer Science & Engineering**, International Standard University (ongoing)
+- 💻 **Diploma in Computer Science**, North Bengal Institute of Technology, Bogura (2021, CGPA 3.56)
+- 🏫 **SSC (Science)**, Panchgachi High School (2017, GPA 3.95)
 ## Skills
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
