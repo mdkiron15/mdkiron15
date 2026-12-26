@@ -1,6 +1,6 @@
 # Hi, I’m Md Kiron Shikhe 👋
 
-Beginner web developer from Dhaka, Bangladesh. I’m learning by building small things and putting them on GitHub.
+Beginner web developer from Gazipur, Bangladesh. I’m learning by building small things and putting them on GitHub.
 
 ## What I’m up to
 - 🔭 Building my personal portfolio website
@@ -14,7 +14,9 @@ Beginner web developer from Dhaka, Bangladesh. I’m learning by building small 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## Find me
+## Find me 
+- 💼 [My Portfolio](https://kiron-portfolio.netlify.app/)
 - 🌐 [My website](https://delightful-snickerdoodle-1af621.netlify.app)
 - 📘 [Facebook](https://www.facebook.com/share/1DxVamjiqJ/)
 - ✉️ mdkiron8920@gmail.com
+
